@@ -14,7 +14,7 @@ project:
     - file: lecture_16_example.ipynb
     - file: project_1.ipynb
     - file: README.md
-    
+    - file: project_2.ipynb
 site:
   template: book-theme
   # options:

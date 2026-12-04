@@ -6,4 +6,6 @@ dependencies = [
     "ipykernel>=6.31.0",
     "jupyter-book==2.*",
     "pandas>=2.3.3",
+    "plotly>=7.1.0",
+    "requests>=2.32.5",
 ]
