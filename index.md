@@ -1,3 +1,3 @@
 # Yanting Luo's Portfolio
 
-Welcome! Work in progress.
+Welcome! Here are my projects for Computing in Context.
