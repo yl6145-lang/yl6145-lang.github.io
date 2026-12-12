@@ -15,6 +15,7 @@ project:
     - file: project_1.ipynb
     - file: README.md
     - file: project_2.ipynb
+    - file: project_3.ipynb
 site:
   template: book-theme
   # options:
